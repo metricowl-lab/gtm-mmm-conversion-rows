@@ -1,0 +1,6 @@
+homepage: "https://www.metricowl.co.uk"
+documentation: "https://www.metricowl.co.uk/gtm-templates#mmm-conversion-rows"
+versions:
+  # Latest version
+  - sha: e697d8cf4b0a9cdabf1055054a3398be9f4239d1
+    changeNotes: Initial release.
