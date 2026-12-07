@@ -168,6 +168,8 @@ Or import `template.tpl` from this repository: Templates, New, then the menu at 
 
 Open an issue in this repository, or email the address on https://www.metricowl.co.uk.
 
+> **Email notice:** the Metric Owl email address is for legitimate enquiries only, such as questions about this template. Unsolicited marketing emails will be reported.
+
 ## Licence
 
 Apache License 2.0. Copyright 2026 Metric Owl Ltd.
